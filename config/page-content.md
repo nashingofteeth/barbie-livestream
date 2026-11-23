@@ -1,8 +1,8 @@
 ## Tonight's Double Feature
 
-**[Barbie in the Pink Shoes (2013)](https://boxd.it/5dRG)**
+**[Barbie: Spy Squad (2016)](https://boxd.it/d8rk)**
 
-About a young girl who finds a pair of pink ballet shoes and is taken to a magical ballet land.There she learns how to help her friends and follow her instincts.
+Barbie and her best friends Teresa and Renee transform from hard-working gymnasts to undercover secret agents. When their amazing gymnastics skills catch the eye of a top-secret spy agency, the girls are soon following clues to a gem-stealing cat burglar, using high-tech gadgets, glam disguises and cute robo-pets to save the day.
 
 *Start time: 7pm PST*
 
@@ -45,3 +45,4 @@ About a young girl who finds a pair of pink ballet shoes and is taken to a magic
 - 08/23/2026 - [Barbie: The Princess & the Popstar (2012)](https://boxd.it/4eci) & [VeggieTales: Princess and the Popstar (2011)](https://boxd.it/8mai)
 - 09/06/2026 - [Barbie Fairytopia - Magic of the Rainbow (2007)](https://boxd.it/1Jri)
 - 10/04/2026 - [Barbie and the Secret Door (2014)](https://boxd.it/8R2k)
+- 11/01/2026 - [Barbie in the Pink Shoes (2013)](https://boxd.it/5dRG)
