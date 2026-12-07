@@ -1,8 +1,8 @@
 ## Tonight's Double Feature
 
-**[Barbie: Spy Squad (2016)](https://boxd.it/d8rk)**
+**[Barbie Mariposa (2008)](https://boxd.it/1Hom)**
 
-Barbie and her best friends Teresa and Renee transform from hard-working gymnasts to undercover secret agents. When their amazing gymnastics skills catch the eye of a top-secret spy agency, the girls are soon following clues to a gem-stealing cat burglar, using high-tech gadgets, glam disguises and cute robo-pets to save the day.
+Elina, heroine of the Fairytopia films tells her friend Bibble the story of Flutterfield, a faraway kingdom populated by fairies with butterfly wings. Henna, the evil butterfly fairy has poisoned the queen of Flutterfield in an attempt to take over the kingdom.
 
 *Start time: 7pm PST*
 
@@ -46,3 +46,4 @@ Barbie and her best friends Teresa and Renee transform from hard-working gymnast
 - 09/06/2026 - [Barbie Fairytopia - Magic of the Rainbow (2007)](https://boxd.it/1Jri)
 - 10/04/2026 - [Barbie and the Secret Door (2014)](https://boxd.it/8R2k)
 - 11/01/2026 - [Barbie in the Pink Shoes (2013)](https://boxd.it/5dRG)
+- 11/22/2026 - [Barbie: Spy Squad (2016)](https://boxd.it/d8rk)
